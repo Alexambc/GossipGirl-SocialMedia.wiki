@@ -1,0 +1,21 @@
+# Blair Waldorf's Social Media in 2025  
+
+📸 Instagram: The It-Girl Aesthetic  
+ **Handle:** @BlairWaldorf  
+ **Aesthetic:** Luxury, elegance, designer fashion  
+ **Bio:** *"The Queen B is Back"*  
+ **Followers:** 5M+  
+> ![Blair](https://i.pinimg.com/736x/db/83/40/db8340a17356e4a5e2483908226f77e2.jpg)
+
+### **Top Posts:**  
+1. **OOTD (Outfit of the Day)** – Reels about her daily outfits including brands: Chanel, Dior, Valentino   
+2. **Front Row at Fashion Events** – *"Spotted: Me, front row."*  
+3. **Engagement Announcement to Chuck** – Picture of her hand with ring and the caption would be: *“Three words. Eight letters. Say it and I’m yours.”*  
+
+ **Instagram Story Highlights:**  
+- ✨ **Her favorite looks**  
+- ✈️ **All her trips**  
+- 🤍 **Aesthetic pictures she takes**  
+
+
+---
