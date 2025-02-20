@@ -33,9 +33,18 @@
 
 <img src="https://i.pinimg.com/736x/1d/20/ec/1d20ec52143dc9f43baae28918be56ac.jpg" alt="Chuck Bass 3" width="300">
 
-Top Posts:
+**Top Posts:**
 1. * 🥃 3 AM Limo Selfie – Caption: “Bad decisions make the best stories.”
 2. * 🎲 High-Stakes Poker Night – Screenshot of a ridiculous bet with “Nate said ‘be responsible,’ so I doubled it.”
 3. * 👀 Paparazzi Caught Him Leaving a Gala with Someone Mysterious – Posts it himself with “Let them wonder.”
 4. * 🍔 Late-Night Drive-Thru in a Tux – Blair commenting “Disgraceful.” while Nate likes it
 5. * 💸 Random Stack of Cash on a Bar Tab – Caption: “Don’t remember why. Don’t regret it.”
+
+** Story Highlights:**
+* 🥂 Drunk Texts to Blair – (Never sees the light of day but Nate screenshots them)
+* 💥 Chaotic Nights – Cryptic stories of cigars, spilled champagne, and reckless bets
+* 👔 "Bored & Rich" Moments – Buying something ridiculous just because
+* 🤡 Exposing Nate – Roasting Nate for being “too wholesome” in their friend group
+* 🖤 Soft Chuck Moments (Rare) – Aesthetic shots of Blair with no caption
+
+<img src="https://i.pinimg.com/736x/40/16/ec/4016ecbcfd2911d89b83721145cd915b.jpg" alt="Chuck Bass 4" width="300">
