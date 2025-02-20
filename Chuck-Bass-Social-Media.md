@@ -25,5 +25,10 @@
 <img src="https://i.pinimg.com/736x/cc/d6/9a/ccd69a7dce3d1718696132de955eb360.jpg" alt="Chuck Bass 2" width="300">
 
 # 📸 Finsta(Private Instagram): The Unfiltered Chuck Bass
+* **Handle**: @BassBehindTheScenes
+* **Aesthetic**: Chaotic wealth, reckless luxury, low-key soft side
+* **Bio**: "Don't tell Blair."
+* **🔒 Private Account | Close Friends Only**
+* **Followers**: 48 (just Blair, Nate, Serena, & elite inner circle)
 
-
+<img src="https://i.pinimg.com/736x/1d/20/ec/1d20ec52143dc9f43baae28918be56ac.jpg" alt="Chuck Bass 3" width="300">
