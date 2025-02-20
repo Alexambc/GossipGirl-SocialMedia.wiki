@@ -5,7 +5,8 @@
 **Aesthetic:** Golden-hour selfies, travel pics, boho-chic outfits, party snaps  
 **Bio:** *"Living for the moment. Love me or leave me."*  
 **Followers :** 10M+  
-![Serena ](https://i.pinimg.com/736x/fd/4d/ad/fd4dad341d4bce06bd92b1e458f28594.jpg)
+<img src="https://i.pinimg.com/736x/fd/4d/ad/fd4dad341d4bce06bd92b1e458f28594.jpg" alt="Serena" width="300">
+
 ### **Top Posts:**  
  **Bali, Mykonos, Paris** – Captions like *"Lost but never looking to be found."*  
  **VIP Parties & Fashion Week** – Champagne in hand, always front row  
@@ -18,7 +19,8 @@
 - 📸 **Press Features & Brand Collabs**  
 
 ---
-![serena2](https://i.pinimg.com/736x/a5/af/4d/a5af4d0b0a8a394e0012682b40ebc2f9.jpg)
+
+<img src="https://i.pinimg.com/736x/a5/af/4d/a5af4d0b0a8a394e0012682b40ebc2f9.jpg" alt="Serena" width="300">
 
 ## 🎥 TikTok: The Accidental Influencer  
  **@SerenaVee** – 7.5M Followers  
