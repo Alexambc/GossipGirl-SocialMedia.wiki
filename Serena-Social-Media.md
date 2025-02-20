@@ -31,9 +31,9 @@
  **Behind-the-Scenes of Fashion Week** – Front-row chaos.  
  **Spilling Tea on Past Relationships** – Deletes it hours later.  
 
-
 ---
 
+**XOXO, Gossip Girl**  
 
 
 
