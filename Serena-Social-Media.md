@@ -1,14 +1,15 @@
 # Serena Van der Woodsen’s Social Media in 2025  
 
-## 📸 Instagram: The Messy It-Girl  
- **Aesthetic:** Golden-hour selfies, travel pics, boho-chic outfits, party snaps  
+## 📸 Instagram: The Messy It-Girl
+**Handle:** @SerenaVDW
+**Aesthetic:** Golden-hour selfies, travel pics, boho-chic outfits, party snaps  
 **Bio:** *"Living for the moment. Love me or leave me."*  
-**Follower Count:** 10M+  
+**Followers :** 10M+  
 
 ### **Top Posts:**  
  **Bali, Mykonos, Paris** – Captions like *"Lost but never looking to be found."*  
  **VIP Parties & Fashion Week** – Champagne in hand, always front row  
- ** Moments with Friends** – Unfiltered but still perfect  
+ ** Moments with Friends** – Out in the city and parties  
 
 ✨ **Instagram Story Highlights:**  
 - ✈️ **Private Jet Life**  
