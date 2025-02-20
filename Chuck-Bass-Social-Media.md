@@ -24,6 +24,6 @@
 
 <img src="https://i.pinimg.com/736x/cc/d6/9a/ccd69a7dce3d1718696132de955eb360.jpg" alt="Chuck Bass 2" width="300">
 
-
+# 📸 Finsta(Private Instagram): The Unfiltered Chuck Bass
 
 
