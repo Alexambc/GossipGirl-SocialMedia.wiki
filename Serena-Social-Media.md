@@ -35,7 +35,7 @@
 ## 🔗 Navigation  
 [🏠 Back to Home](Home)  
 [➡️ Blair’s Social Media](Blair-Waldorf-Social-Media)  
-[➡️ Chuck’s Online Persona](Chuck-Bass-Social-Media)  
+[➡️ Chuck’s mysterious Life](Chuck-Bass-Social-Media)  
 [➡️ Gossip Girl in the TikTok Era](Gossip-Girl-TikTok)  
 
 ---
