@@ -17,3 +17,25 @@
 
 <img src="https://i.pinimg.com/736x/f7/4d/9e/f74d9e69a4d3863640417cf7993b3b0d.jpg" alt="Nate 2" width="300">
 
+**Instagram Story Highlights:**
+* 🏀 Game Days – NBA games, tennis matches, or anything competitive
+* 🚤 Hamptons Life – Boats, beaches, and bonfires
+* 📰 Work Mode – Behind-the-scenes at The Spectator
+* 🍸 Night Out – Classy, but still a little reckless
+* 🌍 Travel – Ski trips, European summers, spontaneous getaways
+
+* # 🎵 TikTok: The Chill Rich Guy Everyone Loves
+* **Handle**: @NateArchibald
+* **Aesthetic**: Low-effort cool, sports, lifestyle
+* **Bio**: "I just go with the flow."
+* **Followers**: 1.8M
+
+Top Videos:
+1. 🏀 POV: Your Friend With Courtside Seats – Clips from Knicks games with a caption like “Guess I have to go.”
+2. “Rich People Don’t Know What Things Cost” Challenge – Failing hilariously while trying to guess the price of everyday items
+3. 🍸 Get Ready With Me (But Effortless) – Throwing on a suit last minute for a gala, captioned “Idk, does this work?”
+4. 📰 "Day in My Life: Media Exec Edition" – Half work, half leisure, somehow looking stress-free
+
+<img src="https://i.pinimg.com/736x/13/04/a9/1304a99fa2c635985255ed90e0a5d06f.jpg" alt="Nate 3" width="300">
+
+
