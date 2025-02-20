@@ -41,5 +41,5 @@
 2. * "If you don’t carry a book everywhere, what exactly are you running from?"
 3. * "Great writers steal. Gossip Girl just made it profitable."
 
-
+**XOXO, Gossip Girl**  
 
