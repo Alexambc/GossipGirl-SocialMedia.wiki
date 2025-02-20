@@ -19,5 +19,5 @@
 - ✈️ **All her trips**  
 - 🤍 **Aesthetic pictures she takes**  
 
-
+# 🚫 BLAIR WOULD NOT BE ON TIKTOK 🚫
 ---
