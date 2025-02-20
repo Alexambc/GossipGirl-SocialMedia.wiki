@@ -39,7 +39,4 @@
 * [ Dan Humphrey’s Blogger Aesthetic](Dan-Humphrey-Social-Media)
 * [ Gossip Girl in the TikTok Era](Gossip-Girl-TikTok)  
 
----
-***
-
 
