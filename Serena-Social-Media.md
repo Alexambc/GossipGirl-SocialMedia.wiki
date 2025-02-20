@@ -1,6 +1,6 @@
-# Serena van der Woodsen’s Social Media in 2025  
+# Serena Van der Woodsen’s Social Media in 2025  
 
-## ✨ Instagram: The Effortless It-Girl  
+## 📸 Instagram: The Messy It-Girl  
  **Aesthetic:** Golden-hour selfies, travel pics, boho-chic outfits, party snaps  
 **Bio:** *"Living for the moment. Love me or leave me."*  
 **Follower Count:** 10M+  
@@ -27,9 +27,6 @@
  **“Get Ready With Me”** – Doesn’t even try, still looks perfect.  
  **Behind-the-Scenes of Fashion Week** – Front-row chaos.  
  **Spilling Tea on Past Relationships** – Deletes it hours later.  
-
-
----
 
 
 ---
