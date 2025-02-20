@@ -21,3 +21,5 @@
 
 # 🚫 BLAIR WOULD NOT BE ON TIKTOK 🚫
 ---
+
+**XOXO, Gossip Girl**  
