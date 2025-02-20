@@ -17,9 +17,8 @@
 **Instagram Story Highlights:**
 * 📖 Favorite Reads – Recs from Fitzgerald to obscure indie authors
 * ☕ Brooklyn Life – Rainy streets, coffee shops, and fire escapes
-* 🎞️ Old Money Aesthetic – Black-and-white photos of the Upper East Side
-* ✍️ Writing Process – Typewriter sounds, pages filled with scribbles
-* 🖤 Gossip Girl Era – Cryptic throwbacks with “IYKYK.”
+
+<img src="https://i.pinimg.com/736x/09/47/51/0947518368a47ae1ab12b29e8d4dc3e2.jpg" alt="Dan Humphrey 2" width="300">
 
 # Twitter (X): The Brooding Writer
 * **Handle**: @LonelyBoy
@@ -35,7 +34,8 @@
 * "Some people never really leave your story. They just turn into metaphors."
 * "Falling for a dream always ends in waking up."
 
-![image](https://github.com/user-attachments/assets/d7f579b6-d68c-406e-aa6a-86e83fa70f64)
+<img src="https://i.pinimg.com/736x/b7/07/9d/b7079d0c19a9bd859b3413658307058a.jpg" alt="Dan Humphrey 3" width="300">
+
  
 1. * 📚 Pretentious Literary Takes:
 2. * "If you don’t carry a book everywhere, what exactly are you running from?"
