@@ -21,12 +21,12 @@
 * 🖤 Gossip Girl Era – Cryptic throwbacks with “IYKYK.”
 
 # Twitter (X): The Brooding Writer
-* Handle: @LonelyBoy
-* Display Name: Daniel Humphrey
-* Bio: "Writer. Observer. Occasional antagonist."
-* 📍Brooklyn, NY
+* **Handle**: @LonelyBoy
+* **Display Name**: Daniel Humphrey
+* **Bio**: "Writer. Observer. Occasional antagonist."
+* 📍**Brooklyn, NY**
 * 📝 Probably working on something you'll overanalyze.
-* Followers: 500K
+*** Followers**: 500K
 
 **Top Tweets:**
 * 📌 Pinned Tweet: "Every writer is a liar. The best ones just make you believe them." – 50K likes, 10K retweets
