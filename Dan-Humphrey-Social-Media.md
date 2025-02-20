@@ -4,7 +4,8 @@
 *  **Bio**: "The world isn’t written in black and white."
 *  **Followers**: 250K
 
-![image](https://github.com/user-attachments/assets/eaceb4d3-8655-47f3-835d-15b13ae0f595) width="300">
+<img src="https://i.pinimg.com/736x/36/85/f4/3685f430b5d655fc5852eb1d7bf0e9c3.jpg" alt="Dan Humphrey" width="300">
+
 
 **Top Posts:**
 1. * 📖 Bookstore Finds – Stacks of well-worn novels, captioned: “Some books choose you.”
