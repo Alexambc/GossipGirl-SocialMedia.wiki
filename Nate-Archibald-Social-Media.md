@@ -39,3 +39,4 @@ Top Videos:
 <img src="https://i.pinimg.com/736x/13/04/a9/1304a99fa2c635985255ed90e0a5d06f.jpg" alt="Nate 3" width="300">
 
 
+**XOXO, Gossip Girl**  
