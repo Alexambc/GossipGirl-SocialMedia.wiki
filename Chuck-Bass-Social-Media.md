@@ -48,3 +48,5 @@
 * 🖤 Soft Chuck Moments (Rare) – Aesthetic shots of Blair with no caption
 
 <img src="https://i.pinimg.com/736x/40/16/ec/4016ecbcfd2911d89b83721145cd915b.jpg" alt="Chuck Bass 4" width="300">
+
+**XOXO, Gossip Girl**  
