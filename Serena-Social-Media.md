@@ -11,7 +11,7 @@
  ** Moments with Friends** – Unfiltered but still perfect  
 
 ✨ **Instagram Story Highlights:**  
-- ✈️ **Jet-Set Life**  
+- ✈️ **Private Jet Life**  
 - 💃 **NYC Nights**  
 - 💋 **Bestie Moments (ft. Blair, sometimes )**  
 - 📸 **Press Features & Brand Collabs**  
