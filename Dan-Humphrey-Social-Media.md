@@ -6,7 +6,7 @@
 
 ![image](https://github.com/user-attachments/assets/eaceb4d3-8655-47f3-835d-15b13ae0f595)
 
-** Top Posts:**
+**Top Posts:**
 * 📖 Bookstore Finds – Stacks of well-worn novels, captioned: “Some books choose you.”
 * ☕ Candid Coffee & Writing Shots – A typewriter, a black coffee, and a half-written manuscript in a dimly lit café
 * 📸 Spotted in the Upper East Side – A blurry photo of Serena with no context, captioned “Some stories never really end.”
