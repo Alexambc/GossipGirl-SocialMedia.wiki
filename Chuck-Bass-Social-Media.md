@@ -16,5 +16,14 @@
 * 🎲 High-Stakes Poker Night – Just chips, a whiskey glass, and a winning hand with “Bet on yourself.”
 * 🛩️ Private Jet POV – Caption: “If you have to ask, you can’t afford it.”
 
-<img src="https://i.pinimg.com/736x/9a/84/ad/9a84adf144974a9440b30a105f92f495.jpg" alt="Chuck Bass 2" width="300">
+** Story Highlights:**
+* 🏨 **Empire Hotel** – Exclusive behind-the-scenes glimpses
+* 💼 **Business** – High-powered meetings with cryptic captions
+* 🍸 **Cocktail Hour** – Fine whiskey, cigars, and luxury lounges
+* 🖤 **Blair** – Occasionally, just a crown emoji 👑
+
+<img src="https://i.pinimg.com/736x/cc/d6/9a/ccd69a7dce3d1718696132de955eb360.jpg" alt="Chuck Bass 2" width="300">
+
+
+
 
