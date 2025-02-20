@@ -30,11 +30,15 @@
 
 **Top Tweets:**
 * 📌 Pinned Tweet: "Every writer is a liar. The best ones just make you believe them." – 50K likes, 10K retweets
-
 * 🖤 Subtweets That Are Definitely About Serena:
-
 * "Some people never really leave your story. They just turn into metaphors."
 * "Falling for a dream always ends in waking up."
+
+![image](https://github.com/user-attachments/assets/d7f579b6-d68c-406e-aa6a-86e83fa70f64)
+ 
+1. * 📚 Pretentious Literary Takes:
+2. * "If you don’t carry a book everywhere, what exactly are you running from?"
+3. * "Great writers steal. Gossip Girl just made it profitable."
 
 
 
