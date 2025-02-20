@@ -18,7 +18,7 @@
 - 📸 **Press Features & Brand Collabs**  
 
 ---
-
+![serena2](https://i.pinimg.com/736x/a5/af/4d/a5af4d0b0a8a394e0012682b40ebc2f9.jpg)
 
 ## 🎥 TikTok: The Accidental Influencer  
  **@SerenaVee** – 7.5M Followers  
