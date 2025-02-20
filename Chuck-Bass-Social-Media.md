@@ -1,4 +1,4 @@
-#📸 Main Instagram: The Dark Prince of New York
+# 📸 Main Instagram: The Dark Prince of New York
 
 * **Handle**: @RealCharlesBass
 * **Aesthetic**: Power, luxury, mystery
