@@ -16,7 +16,7 @@
 4. * 🎲 High-Stakes Poker Night – Just chips, a whiskey glass, and a winning hand with “Bet on yourself.”
 5. * 🛩️ Private Jet POV – Caption: “If you have to ask, you can’t afford it.”
 
-** Story Highlights:**
+**Story Highlights:**
 * 🏨 **Empire Hotel** – Exclusive behind-the-scenes glimpses
 * 💼 **Business** – High-powered meetings with cryptic captions
 * 🍸 **Cocktail Hour** – Fine whiskey, cigars, and luxury lounges
@@ -40,7 +40,7 @@
 4. * 🍔 Late-Night Drive-Thru in a Tux – Blair commenting “Disgraceful.” while Nate likes it
 5. * 💸 Random Stack of Cash on a Bar Tab – Caption: “Don’t remember why. Don’t regret it.”
 
-** Story Highlights:**
+**Story Highlights:**
 * 🥂 Drunk Texts to Blair – (Never sees the light of day but Nate screenshots them)
 * 💥 Chaotic Nights – Cryptic stories of cigars, spilled champagne, and reckless bets
 * 👔 "Bored & Rich" Moments – Buying something ridiculous just because
